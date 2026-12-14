@@ -11,7 +11,7 @@ Desde siempre, cuando queríamos consumir algún tipo de entretenimiento digital
 
 Antes de Internet, se debía adquirir en formato físico el producto a través del cual podíamos disfrutar de nuestra pieza de entretenimiento. No fue hasta finales de los 90 y principios del 2000 que el formato 100% digital empezó a generalizarse. Esto traía beneficios, como que era mucho más cómodo, y en algunas ocasiones barato porque las empresas no tenían que gastar dinero en la manufactura de sus productos digitales. Por eso, no tardó en convertirse en el formato preferido por los usuarios.
 
->En este post me voy a centrar en específico en el caso de lso videojuegos, pero si te interesa el mundo del streaming y cómo cada vez va a peor, [en este post](diamanuel.com/post/decadencia-streaming) hablo sobre eso
+>En este post me voy a centrar en específico en el caso de los videojuegos, pero si te interesa el mundo del streaming y cómo cada vez va a peor, [en este post](https://diamanuel.com/post/decadencia-streaming/) hablo sobre eso
 
 Sin embargo, también tenía sus inconvenientes. Por ejemplo, realmente cuando compras un juego no posees el juego, sino que tu cuenta asociada a esa compra recibe una *licencia* para jugarlo. Suena bastante mal, y en ciertos casos lo es, pero para el usuario promedio solo significa que no pueden transferir el juego a otra cuenta. En realidad, esto supone algo más: no puedes revender o compartir el juego, y en cualquier momento pueden cerrar la tienda o banearte la cuenta y perderías todos tus juegos y no podrías quejarte porque está incluido en sus condiciones de uso.
 

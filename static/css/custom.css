@@ -830,3 +830,15 @@ html[data-theme="dark"] code {
 .well a {
   color: #333333 !important;
 }
+
+/* ==========================================================================
+   EASTER EGG GASTER: al escribir "gaster", toda la web pasa a Wingdings
+   (la clase .gaster-mode la añade el script de footer.html)
+   :not(#_) sube la especificidad para ganar a los !important de main.css
+   Los iconos de Font Awesome se excluyen para que no se rompan
+   ========================================================================== */
+html.gaster-mode *:not(.fa):not(.fas):not(.fab):not(.far):not(#_),
+html.gaster-mode *:not(.fa):not(.fas):not(.fab):not(.far):not(#_)::before,
+html.gaster-mode *:not(.fa):not(.fas):not(.fab):not(.far):not(#_)::after {
+  font-family: Wingdings !important;
+}

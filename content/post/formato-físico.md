@@ -1,7 +1,7 @@
 ---
-title: "¿Qué supone el fin  del formato físico?"
+title: "¿Qué supone el fin del formato físico?"
 date: 2026-12-14T00:00:00+02:00
-draft: true
+draft: false
 image: "/img/posts/formato-fisico.png"
 tag: ["Videojuegos", "Actualidad", "fisico"]
 ---
